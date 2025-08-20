@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dokgori-grading/static/css/main.28d9cf13.css",
+    "main.js": "/dokgori-grading/static/js/main.8e179b1f.js",
+    "static/js/453.4256b455.chunk.js": "/dokgori-grading/static/js/453.4256b455.chunk.js",
+    "index.html": "/dokgori-grading/index.html",
+    "main.28d9cf13.css.map": "/dokgori-grading/static/css/main.28d9cf13.css.map",
+    "main.8e179b1f.js.map": "/dokgori-grading/static/js/main.8e179b1f.js.map",
+    "453.4256b455.chunk.js.map": "/dokgori-grading/static/js/453.4256b455.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.28d9cf13.css",
+    "static/js/main.8e179b1f.js"
+  ]
+}
